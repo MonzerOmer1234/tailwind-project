@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.card {
+  @apply bg-white rounded shadow-md m-auto overflow-hidden mb-5 relative;
+}
+
+.badge {
+  @apply bg-secondary-100 text-secondary-200 text-xs rounded-full font-bold uppercase w-fit p-2 absolute left-0 top-0 ml-2 mt-2 flex items-center;
+}
+.btn {
+  @apply rounded-full py-2 px-3 text-xs font-bold cursor-pointer uppercase tracking-wider;
+}
+
+
+.show {
+  display: block !important;
+}
